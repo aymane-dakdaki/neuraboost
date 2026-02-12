@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neura Boost | AI-Driven Digital Growth</title>
+    
+    <!-- Favicon / Browser Tab Logo -->
+    <link rel="icon" type="image/png" href="https://media.licdn.com/dms/image/v2/D4E03AQGWt9eNc6skOA/profile-displayphoto-scale_200_200/B4EZxH_GVQHsAY-/0/1770734260632?e=1772668800&v=beta&t=WSAV5j6WlbByk6D7soT9vX_31_uaVFoqZ-TZTNXWXDk">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="neura.css">
+    
+    <!-- Tailwind for Utility Classes -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#1A0B2E',
+                            primary: '#06b6d4',
+                            accent: '#7c3aed',
+                            light: '#e0e7ff'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="antialiased relative">
+
+    <canvas id="neural-canvas"></canvas>
+
+    <!-- NAVIGATION -->
+    <nav class="fixed w-full z-50 bg-[#1A0B2E]/80 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <img src="https://media.licdn.com/dms/image/v2/D4E03AQGWt9eNc6skOA/profile-displayphoto-scale_200_200/B4EZxH_GVQHsAY-/0/1770734260632?e=1772668800&v=beta&t=WSAV5j6WlbByk6D7soT9vX_31_uaVFoqZ-TZTNXWXDk" 
+                         alt="Neura Boost Logo" 
+                         class="w-9 h-9 rounded-full border border-cyan-500/50 shadow-[0_0_10px_rgba(6,182,212,0.3)]">
+                    <a href="#" class="text-2xl font-bold tracking-tighter text-white">
+                        Neura<span class="text-brand-primary">Boost</span>
+                    </a>
+                </div>
+                
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8 text-white">
+                        <a href="#home" class="hover:text-cyan-400 transition px-3 py-2 text-sm font-medium">Home</a>
+                        <a href="#services" class="hover:text-cyan-400 transition px-3 py-2 text-sm font-medium">Services</a>
+                        <a href="#portfolio" class="hover:text-cyan-400 transition px-3 py-2 text-sm font-medium">Work</a>
+                        <a href="#about" class="hover:text-cyan-400 transition px-3 py-2 text-sm font-medium">About</a>
+                        <a href="#contact" class="bg-brand-primary hover:bg-cyan-500 text-[#1A0B2E] px-6 py-2 rounded-full text-sm font-bold transition shadow-[0_0_15px_rgba(6,182,212,0.4)]">Partner With Us</a>
+                    </div>
+                </div>
+
+                <div class="-mr-2 flex md:hidden">
+                    <button id="mobile-menu-btn" type="button" class="p-2 text-gray-300 hover:text-white">
+                        <i data-lucide="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-[#1A0B2E] border-b border-white/10">
+            <div class="px-2 pt-2 pb-3 space-y-1 text-white">
+                <a href="#home" class="block px-3 py-2 rounded-md hover:bg-white/10">Home</a>
+                <a href="#services" class="block px-3 py-2 rounded-md hover:bg-white/10">Services</a>
+                <a href="#portfolio" class="block px-3 py-2 rounded-md hover:bg-white/10">Work</a>
+                <a href="#about" class="block px-3 py-2 rounded-md hover:bg-white/10">About</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-cyan-400 font-bold">Partner With Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <div class="inline-flex items-center gap-2 mb-6 px-4 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 text-sm font-semibold">
+                <span class="relative flex h-2 w-2">
+                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
+                  <span class="relative inline-flex rounded-full h-2 w-2 bg-cyan-500"></span>
+                </span>
+                Your External Growth Department
+            </div>
+            
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-6 text-white">
+                We Boost Your Business.<br>
+                <span class="text-gradient">Revenue Growth Starts Here.</span>
+            </h1>
+            
+            <p class="mt-4 max-w-2xl mx-auto text-xl text-indigo-100/70">
+                Neura Boost is a hybrid team. We combine high-performance ads with custom 
+                <span class="text-cyan-400 font-semibold">AI Agents</span> 
+                to build marketing systems that run themselves.
+            </p>
+            
+            <div class="mt-10 flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#portfolio" class="px-8 py-3 rounded-full bg-white text-[#1A0B2E] font-bold hover:bg-cyan-50 transition shadow-[0_0_20px_rgba(255,255,255,0.2)]">
+                    View Our Work
+                </a>
+                <a href="#contact" class="px-8 py-3 rounded-full border border-cyan-500/40 text-cyan-300 hover:bg-cyan-500/10 transition font-medium">
+                    Collaborate
+                </a>
+            </div>
+        </div>
+        
+        <div class="hero-glow animate-pulse-slow"></div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="py-20 bg-black/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-extrabold text-white sm:text-5xl mb-4">The Hybrid Stack</h2>
+                <p class="mt-4 text-xl text-indigo-300/80 max-w-3xl mx-auto">A multi-layered ecosystem where creative intelligence meets autonomous precision. We don't just provide services; we install growth infrastructure.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Paid Ads Card -->
+                <div class="service-card p-10 rounded-3xl group flex flex-col min-h-[500px]">
+                    <div class="w-16 h-16 bg-blue-600/20 rounded-2xl flex items-center justify-center mb-8 border border-blue-500/30 group-hover:scale-110 transition duration-500">
+                        <i data-lucide="bar-chart-3" class="text-blue-400 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-6 text-white">Performance Ad Systems</h3>
+                    <p class="text-indigo-200/80 mb-6 text-lg leading-relaxed flex-grow">
+                        We move beyond standard media buying. Our systems utilize <strong>predictive analysis</strong> and <strong>algorithmic bidding</strong> to dominate the digital landscape. We architect high-ROAS funnels across Google, Meta, and LinkedIn that filter for high-intent leads, ensuring every dollar spent is an investment in your bottom line.
+                    </p>
+                    <ul class="text-sm text-indigo-300 space-y-3 pt-6 border-t border-white/10">
+                        <li class="flex items-center"><i data-lucide="zap" class="w-4 h-4 mr-3 text-cyan-400"></i> Hyper-Targeted Meta/Google Ecosystems</li>
+                        <li class="flex items-center"><i data-lucide="zap" class="w-4 h-4 mr-3 text-cyan-400"></i> Algorithmic Budget Scaling & ROAS Protection</li>
+                        <li class="flex items-center"><i data-lucide="zap" class="w-4 h-4 mr-3 text-cyan-400"></i> Cross-Channel Attribution Modeling</li>
+                    </ul>
+                </div>
+
+                <!-- Web Card -->
+                <div class="service-card p-10 rounded-3xl group flex flex-col min-h-[500px]">
+                    <div class="w-16 h-16 bg-pink-600/20 rounded-2xl flex items-center justify-center mb-8 border border-pink-500/30 group-hover:scale-110 transition duration-500">
+                        <i data-lucide="code-2" class="text-pink-400 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-6 text-white">Digital Architecture</h3>
+                    <p class="text-indigo-200/80 mb-6 text-lg leading-relaxed flex-grow">
+                        We build fast, secure, and hyper-converting digital hubs. Using a stack of <strong>Python, PHP, and Modern JS</strong>, we engineer sites that load in milliseconds and convert like machines. Our technical SEO foundations ensure that you don't just look better than competitors—you rank higher and stay there.
+                    </p>
+                    <ul class="text-sm text-indigo-300 space-y-3 pt-6 border-t border-white/10">
+                        <li class="flex items-center"><i data-lucide="zap" class="w-4 h-4 mr-3 text-pink-400"></i> Custom Full-Stack Web Applications</li>
+                        <li class="flex items-center"><i data-lucide="zap" class="w-4 h-4 mr-3 text-pink-400"></i> Optimized UX for Lead Conversion</li>
+                        <li class="flex items-center"><i data-lucide="zap" class="w-4 h-4 mr-3 text-pink-400"></i> Secure Database & API Engineering</li>
+                    </ul>
+                </div>
+
+                <!-- AI Card -->
+                <div class="service-card p-10 rounded-3xl group flex flex-col min-h-[500px] border-cyan-500/20 shadow-xl shadow-cyan-500/5">
+                    <div class="w-16 h-16 bg-cyan-600/20 rounded-2xl flex items-center justify-center mb-8 border border-cyan-500/40 group-hover:scale-110 transition duration-500">
+                        <i data-lucide="bot" class="text-cyan-300 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-6 text-cyan-300">Autonomous AI Agents</h3>
+                    <p class="text-indigo-200/80 mb-6 text-lg leading-relaxed flex-grow">
+                        The core of Neura Boost. We install <strong>n8n-powered workflows</strong> that act as autonomous employees. From instant WhatsApp lead qualification to intelligent CRM management and automated content distribution, we build systems that replace 40+ hours of manual labor per week with pure code.
+                    </p>
+                    <ul class="text-sm text-indigo-300 space-y-3 pt-6 border-t border-white/10">
+                        <li class="flex items-center"><i data-lucide="zap" class="w-4 h-4 mr-3 text-cyan-400"></i> Custom n8n Automation Workflows</li>
+                        <li class="flex items-center"><i data-lucide="zap" class="w-4 h-4 mr-3 text-cyan-400"></i> LLM-Driven Lead Qualification Systems</li>
+                        <li class="flex items-center"><i data-lucide="zap" class="w-4 h-4 mr-3 text-cyan-400"></i> 24/7 API Monitoring & Auto-Response</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO SECTION -->
+    <section id="portfolio" class="py-20 bg-black/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-3xl font-bold text-white">Recent Work</h2>
+                    <p class="mt-2 text-indigo-300">A mix of paid traffic success and automation engineering.</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="group relative overflow-hidden rounded-2xl bg-[#1e143b] border border-white/5 hover:border-cyan-500/50 transition duration-300">
+                    <div class="h-64 bg-[#160f2e] w-full flex items-center justify-center group-hover:bg-[#1a1235] transition">
+                        <i data-lucide="bar-chart" class="w-16 h-16 text-indigo-500/50 group-hover:text-cyan-400/80 transition transform group-hover:scale-110 duration-500"></i>
+                    </div>
+                    <div class="absolute bottom-0 left-0 p-8 z-20 bg-gradient-to-t from-[#1e143b] to-transparent w-full text-left">
+                        <div class="text-cyan-400 text-xs font-bold mb-2 tracking-wider uppercase">Google Ads + SEO</div>
+                        <h3 class="text-2xl font-bold text-white mb-2">Service Business Scale-Up</h3>
+                        <p class="text-indigo-300 text-sm">Scaled a local client to $5k/mo spend with a 450% ROAS using python scripts to automate keyword bidding.</p>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-2xl bg-[#1e143b] border border-white/5 hover:border-purple-500/50 transition duration-300">
+                    <!-- Adjusted positioning container for the nodes -->
+                    <div class="h-64 bg-[#160f2e] w-full flex items-center justify-center relative overflow-hidden group-hover:bg-[#1a1235] transition">
+                        <!-- Node Wrapper centered and slightly shifted right -->
+                        <div class="relative w-[220px] h-[100px] translate-x-4">
+                            <!-- Green (Top Left) -->
+                            <div class="absolute top-0 left-0 w-12 h-12 rounded bg-green-500/20 border border-green-500 group-hover:shadow-[0_0_15px_rgba(34,197,94,0.4)] transition"></div>
+                            <!-- Blue (Bottom Center) -->
+                            <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-12 h-12 rounded bg-blue-500/20 border border-blue-500 group-hover:shadow-[0_0_15px_rgba(59,130,246,0.4)] transition"></div>
+                            <!-- Purple (Top Right) -->
+                            <div class="absolute top-0 right-0 w-12 h-12 rounded bg-purple-500/20 border border-purple-500 group-hover:shadow-[0_0_15px_rgba(168,85,247,0.4)] transition"></div>
+                            
+                            <!-- Connecting Lines -->
+                            <svg class="absolute inset-0 w-full h-full pointer-events-none opacity-50">
+                                <path d="M24 48 L110 80 L196 48" stroke="gray" stroke-width="2" fill="none"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="absolute bottom-0 left-0 p-8 z-20 bg-gradient-to-t from-[#1e143b] to-transparent w-full text-left">
+                        <div class="text-purple-400 text-xs font-bold mb-2 tracking-wider uppercase">n8n Automation</div>
+                        <h3 class="text-2xl font-bold text-white mb-2">Real Estate Lead Agent</h3>
+                        <p class="text-indigo-300 text-sm">Built a complex n8n workflow that qualifies FB leads via WhatsApp API instantly and syncs to SQL database.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-20 border-y border-white/5 bg-gradient-to-r from-[#1A0B2E] to-[#1e1035]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2 text-left">
+                <h2 class="text-3xl font-bold mb-6 text-white">We are Neura Boost.</h2>
+                <div class="space-y-4 text-indigo-200">
+                    <p>We are a hybrid team of marketing strategists and AI engineers. We believe modern businesses need more than just traditional advertising, they need intelligent, autonomous systems that drive results without constant manual input.</p>
+                    <p>Our methodology combines data-backed traffic acquisition with custom-coded software. While other agencies are manually pulling reports, our Neura Boost agents are optimizing your campaigns in real-time to maximize ROI.</p>
+                </div>
+                
+                <div class="mt-8 flex flex-wrap gap-2">
+                    <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm text-indigo-200">Google Ads Specialists</span>
+                    <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-sm text-indigo-200">Full-Stack Dev</span>
+                    <span class="px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-sm text-cyan-300">n8n Experts</span>
+                    <span class="px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-sm text-cyan-300">Digital Growth Strategy</span>
+                </div>
+            </div>
+            
+            <div class="md:w-1/2 grid grid-cols-2 gap-4">
+                <div class="bg-[#241242] p-6 rounded-xl text-center border border-white/5">
+                    <div class="text-4xl font-bold text-white mb-1">4.5x</div>
+                    <div class="text-sm text-indigo-300">Avg. ROAS</div>
+                </div>
+                <div class="bg-[#241242] p-6 rounded-xl text-center border border-white/5">
+                    <div class="text-4xl font-bold text-white mb-1">100+</div>
+                    <div class="text-sm text-indigo-300">Automations Built</div>
+                </div>
+                <div class="bg-[#241242] p-6 rounded-xl text-center border border-white/5">
+                    <div class="text-4xl font-bold text-cyan-400 mb-1">24/7</div>
+                    <div class="text-sm text-indigo-300">System Uptime</div>
+                </div>
+                <div class="bg-[#241242] p-6 rounded-xl text-center border border-white/5">
+                    <div class="text-4xl font-bold text-white mb-1">100%</div>
+                    <div class="text-sm text-indigo-300">Team Dedication</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT / COLLABORATION SECTION -->
+    <section id="contact" class="py-24 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 text-center z-10 relative">
+            <h2 class="text-5xl font-extrabold text-white mb-6">Start a Collaboration</h2>
+            <p class="text-xl text-indigo-200 mb-16 max-w-2xl mx-auto">Ready to grow your business together and dominate your market? Reach out via your preferred channel below.</p>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+                <!-- Email Option -->
+                <a href="mailto:neuraboosting@gmail.com" class="group p-8 bg-white/5 rounded-3xl border border-white/10 backdrop-blur-sm hover:border-cyan-500/50 transition duration-300 flex flex-col items-center justify-center">
+                    <div class="w-16 h-16 bg-cyan-500/10 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <i data-lucide="mail" class="text-cyan-400 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-2">Email Us</h3>
+                    <p class="text-indigo-300 mb-4 text-sm">Best for detailed project briefs.</p>
+                    <span class="text-cyan-400 font-bold break-all">neuraboosting@gmail.com</span>
+                </a>
+
+                <!-- WhatsApp Option -->
+                <a href="https://wa.me/212775939208" target="_blank" class="group p-8 bg-white/5 rounded-3xl border border-white/10 backdrop-blur-sm hover:border-green-500/50 transition duration-300 flex flex-col items-center justify-center">
+                    <div class="w-16 h-16 bg-green-500/10 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <i data-lucide="phone" class="text-green-400 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-2">WhatsApp</h3>
+                    <p class="text-indigo-300 mb-4 text-sm">Direct line for instant chat.</p>
+                    <span class="text-green-400 font-bold">+212 775 939 208</span>
+                </a>
+
+                <!-- LinkedIn Option -->
+                <a href="https://www.linkedin.com/in/neura-boost" target="_blank" class="group p-8 bg-white/5 rounded-3xl border border-white/10 backdrop-blur-sm hover:border-blue-500/50 transition duration-300 flex flex-col items-center justify-center">
+                    <div class="w-16 h-16 bg-blue-500/10 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <i data-lucide="linkedin" class="text-blue-400 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-2">LinkedIn</h3>
+                    <p class="text-indigo-300 mb-4 text-sm">Connect with our team.</p>
+                    <span class="text-blue-400 font-bold">Neura Boost</span>
+                </a>
+            </div>
+        </div>
+        <div class="absolute -bottom-24 -right-24 w-96 h-96 bg-brand-primary/5 rounded-full blur-[100px] -z-10"></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#0f071b] py-16 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div class="flex items-center justify-center gap-3 mb-6">
+                 <img src="https://media.licdn.com/dms/image/v2/D4E03AQGWt9eNc6skOA/profile-displayphoto-scale_200_200/B4EZxH_GVQHsAY-/0/1770734260632?e=1772668800&v=beta&t=WSAV5j6WlbByk6D7soT9vX_31_uaVFoqZ-TZTNXWXDk" 
+                         alt="Neura Boost Logo" 
+                         class="w-8 h-8 rounded-full border border-cyan-500/30">
+                <span class="text-2xl font-bold tracking-tighter text-white">
+                    Neura<span class="text-cyan-500">Boost</span>
+                </span>
+            </div>
+            
+            <div class="mt-8 flex justify-center space-x-8 text-gray-400">
+                <a href="https://www.linkedin.com/in/neura-boost" target="_blank" class="hover:text-cyan-400 transition transform hover:scale-110">
+                    <i data-lucide="linkedin"></i>
+                </a>
+                <a href="https://www.instagram.com/neura_boost/" target="_blank" class="hover:text-pink-400 transition transform hover:scale-110">
+                    <i data-lucide="instagram"></i>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61582338548524" target="_blank" class="hover:text-blue-500 transition transform hover:scale-110">
+                    <i data-lucide="facebook"></i>
+                </a>
+            </div>
+            
+            <div class="mt-10 pt-8 border-t border-white/5 text-gray-600 text-xs">
+                &copy; <span id="year"></span> Neura Boost. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- External JS -->
+    <script src="neura.js"></script>
+</body>
+</html>

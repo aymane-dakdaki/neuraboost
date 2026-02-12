@@ -1,0 +1,78 @@
+/* --- GLOBAL STYLES --- */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #1A0B2E;
+    color: #e0e7ff;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* --- GRADIENTS & GLOWS --- */
+.text-gradient {
+    background: linear-gradient(to right, #06b6d4, #a78bfa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-glow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 600px;
+    height: 600px;
+    background: rgba(6, 182, 212, 0.05);
+    border-radius: 50%;
+    filter: blur(120px);
+    z-index: -10;
+}
+
+/* --- CARDS --- */
+.service-card {
+    transition: all 0.3s ease;
+    background: rgba(26, 11, 46, 0.6); 
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(6, 182, 212, 0.1);
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    border-color: #06b6d4;
+    box-shadow: 0 0 30px rgba(6, 182, 212, 0.15);
+}
+
+/* --- BACKGROUND CANVAS --- */
+#neural-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -10;
+    pointer-events: none;
+}
+
+/* --- SCROLLBAR --- */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #1A0B2E;
+}
+::-webkit-scrollbar-thumb {
+    background: #341c5c;
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #06b6d4;
+}
+
+/* --- ANIMATIONS --- */
+@keyframes pulse {
+    0%, 100% { opacity: 0.8; }
+    50% { opacity: 0.4; }
+}
+
+.animate-pulse-slow {
+    animation: pulse 6s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
